@@ -1,1 +1,1 @@
-[Github Accound](https://github.com/TitiTimo)
+[Github Account](https://github.com/TitiTimo)
