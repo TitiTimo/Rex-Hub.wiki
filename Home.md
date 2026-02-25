@@ -11,5 +11,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/TitiTimo/Rex-Hub/refs
 ## What executor you need to install:
 
 • [Arceus x Neo](https://spdmteam.com/neo)
-• [Cryptic](https://getcryptic)
 
