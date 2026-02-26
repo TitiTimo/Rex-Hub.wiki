@@ -11,4 +11,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/TitiTimo/Rex-Hub/refs
 ## What executor you need to install:
 
 • [Arceus x Neo](https://spdmteam.com/neo)
-
+• [Arceus x V5](https://spdmteam.com/v5)
+ 
+## Where we can found the script:
+• [ScriptBlox](https://scriptblox.com)
